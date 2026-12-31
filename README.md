@@ -1,5 +1,5 @@
 # 💫 About Me:
-👩‍🔬 PhD student at the University of Cambridge (StranksLab) in ChemEng/Physics<br>☀️ Working on optoelectronics/perovskite solar cells<br>🔬 Studying charge recombination and trapping in perovskite films<br>⚡ Methods: transient spectroscopy<br>📊 Fitting recombination models with ML<br>📄 Publications: https://scholar.google.com/citations?user=IqdRg0AAAAAJ&hl=en<br>👥 StranksLab: https://www.stranks.oe.phy.cam.ac.uk/team/members
+👩‍🔬 PhD student at the University of Cambridge (StranksLab) in ChemEng/Physics<br>☀️ Working on optoelectronics/perovskite solar cells<br>🔬 Studying charge recombination and trapping in perovskite films<br>⚡ Methods: transient spectroscopy<br>📊 Fitting recombination models with ML<br>📄 Publications: https://scholar.google.com/citations?user=IqdRg0AAAAAJ&hl=en<br>👥 StranksLab: https://www.stranks.oe.phy.cam.ac.uk/team/members 
 
 
 ## 🌐 Socials:
