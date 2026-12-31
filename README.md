@@ -10,7 +10,6 @@
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=KonstantinaArmadorou&theme=dracula&hide_border=true&include_all_commits=false&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=KonstantinaArmadorou&theme=dracula&hide_border=true)<br/>
-![](https://github-readme-activity-graph.vercel.app/graph?username=KonstantinaArmadorou&theme=dracula&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=KonstantinaArmadorou&theme=dracula&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
 ## 🏆 GitHub Trophies
