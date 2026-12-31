@@ -16,7 +16,7 @@
 ## 🏆 GitHub Trophies
 ![](https://trophy.ryglcloud.net/?username=KonstantinaArmadorou&theme=dracula&no-frame=false&no-bg=false&margin-w=4)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->## Hi there 👋
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 <!--
 **KonstantinaArmadorou/KonstantinaArmadorou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
